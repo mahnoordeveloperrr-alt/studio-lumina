@@ -79,7 +79,7 @@ const Hero = () => {
       <div className="bracket right" />
       <div className="content">
         <h1 className="title">
-          DESIGN <br /> THAT <span><div className="glow-dot-hero" />INSPIRES</span>
+          DESIGN <br /> THAT <span>INSPIRES</span>
         </h1>
         <div className="bottom-row">
           <div className="small-text">INTERIORS WITH <br /> CHARACTER & <br /> ELEGANCE</div>
